@@ -1,0 +1,2 @@
+967 distinct positive cells with 10+ significant digits
+seeds matching 2+ cells (seed: cells): {4: 103, 7: 50}
