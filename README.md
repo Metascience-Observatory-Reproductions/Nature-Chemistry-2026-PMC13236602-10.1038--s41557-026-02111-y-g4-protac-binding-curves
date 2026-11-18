@@ -11,6 +11,10 @@
 
 Zixuan Wang, Xuan He, Xiaoyun Zhang, Jochen Spiegel, Sean M. Flynn and Shankar Balasubramanian. "Degradation of G-quadruplex-binding proteins in chromatin using G4-ligand-based proteolysis-targeting chimeras". *Nature Chemistry* 18(6), 1092–1101 (2026). DOI: [10.1038/s41557-026-02111-y](https://doi.org/10.1038/s41557-026-02111-y). Europe PMC: [PMC13236602](https://europepmc.org/article/PMC/PMC13236602).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in the supplementary workbook `41557_2026_2111_MOESM10_ESM.xlsx`, which holds one sheet per panel (Extended Data Fig. 1a–d). It corresponds to the source file the article lists as "Source Data Extended Data Fig. 1 Statistical source data." Each sheet has 18 ligand concentrations (column A, "Log[Ligand] (M)", −11 to −5) and, for each compound, three replicate columns of competition values (rows 3–20), with a curve-fit summary to the right. `ed_fig1_source_data.csv` is a transcription of all 1,620 data cells and `ed_fig1_fit_summaries.csv` of the fit tables (`transcribe.py` regenerates both from the workbook).
@@ -178,7 +182,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "Z.W. is supported by a Krishnan-Ang Studentship. The Balasubramanian laboratory is supported by Cancer Research UK core (C9545/A29580; DRCQQR-Nov21/100001) and programme award funding (C9681/A29214; DRCPGM-Jun25/100004) and Herchel Smith Funds."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
